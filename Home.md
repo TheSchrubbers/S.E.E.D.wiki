@@ -1,4 +1,6 @@
 Welcome to the S.E.E.D wiki! (French)
 
-## Introduction
+# Introduction
+## Présentation
+## Installation
 
